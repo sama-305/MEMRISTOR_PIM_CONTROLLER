@@ -1,0 +1,17 @@
+/users/epadsh/Project/design/AND.sv
+/users/epadsh/Project/design/FULLADDER.sv
+/users/epadsh/Project/design/FULLSUBTRACTOR.sv
+/users/epadsh/Project/design/MAX.sv
+/users/epadsh/Project/design/MIN.sv
+/users/epadsh/Project/design/MUX.sv
+/users/epadsh/Project/design/MUX12.sv
+/users/epadsh/Project/design/NAND.sv
+/users/epadsh/Project/design/NOR.sv
+/users/epadsh/Project/design/NOT.sv
+/users/epadsh/Project/design/OR.sv
+/users/epadsh/Project/design/TOP.sv
+/users/epadsh/Project/design/XNOR.sv
+/users/epadsh/Project/design/XOR.sv
+/users/epadsh/Project/design/instruction_decoder.sv
+/users/epadsh/Project/design/row_decoder.sv
+/users/epadsh/Project/design/tb_TOP.sv

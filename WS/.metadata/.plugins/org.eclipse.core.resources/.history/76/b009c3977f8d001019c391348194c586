@@ -1,0 +1,78 @@
+module OR #(parameter N = 64)(   //OR(A,B)=NOT[NOR(A,B)]
+    input  logic clk,
+    input  logic reset,
+    output logic [511:0] col
+	finish outp=0
+);
+
+    localparam logic VG  = 1'b1;
+    localparam logic GND = 1'b0;
+    localparam logic FLOAT = 1'bz; // מצב צף אמיתי
+
+    integer i;
+    logic [1:0] state = 0;
+
+    initial begin
+        if (4*N > 512) begin
+            $display("Error: N is too large. 4*N = %0d exceeds 512.", 4*N);
+            $finish;
+        end
+    end
+
+    always_ff @(posedge clk or posedge reset) begin
+        if (reset) begin
+            for (i = 0; i < 512; i++) begin
+                col[i] <= 1'bz;
+            end
+            state <= 0;
+        end
+        else begin
+            case (state)
+                0: begin
+                    for (i = 0; i < 512; i++) begin
+                        col[i] <= 1'bz;
+                    end
+J=0
+                    state <= 1;
+                end
+
+                1: begin //NOR GATE 
+  		  // איפוס כל הפלטים לערך FLOAT (צף)
+  		   for (i = 0; i < 512; i++) begin
+       			 col[i] <= FLOAT;
+  		   end
+
+                   // for (i = 0; i < N; i++) begin00000
+			
+                        col[J]       <= VG;
+                        col[J + N]   <= VG;
+                        col[J + 3*N] <= GND;
+                    end
+IFJ=N
+                    state <= 2;
+ELSE J++
+                end
+
+                2: begin //NOT GATE 
+  		  // איפוס כל הפלטים לערך FLOAT (צף)
+  		   for (i = 0; i < 512; i++) begin
+       			 col[i] <= FLOAT;
+  		   end
+
+                    //for (i = 0; i < N; i++) begin
+                        col[3*N + i] <= VG;
+                        col[i + 2*N] <= GND;
+                    end
+                    state <= 3;
+                end
+
+                default: begin
+                    state <= 3; // אין פעולות נוספות
+                end
+            endcase
+        end
+		end
+		
+FINISHHHHHHHHHH
+endmodule 
+

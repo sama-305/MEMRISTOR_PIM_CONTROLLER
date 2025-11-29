@@ -1,0 +1,46 @@
+Invoking simulator...
+
+./simv -sml=verdi +UVM_VERDI_TRACE=UVM_AWARE +fsdb+gate=off -ucli2Proc -ucli
+debImport "-i" "-simflow" "-dbdir" "./simv.daidir"
+*Verdi* Loading libsscore_vcs202206.so
+
+FSDB Dumper for VCS, Release Verdi_T-2022.06-SP2, Linux x86_64/64bit, 11/22/2022
+(C) 1996 - 2022 by Synopsys, Inc.
+*Verdi* FSDB WARNING: The FSDB file already exists. Overwriting the FSDB file may crash the programs that are using this file.
+
+*Verdi* : Create FSDB file '/users/epadsh/Project/design/inter_1.fsdb'
+
+*Verdi* : Flush all FSDB Files at 0 ps.
+
+*Verdi* : Enable RPC Server(26271)
+
+srcTBInvokeSim
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2_Full64; Runtime version T-2022.06-SP2_Full64;  Oct 29 12:22 2025
+Verdi>fsdbDumpvars 1 "tb_TOP.DUT"  +all +trace_process;fsdbDumpflush 
+
+*Verdi* : Begin traversing the scope (tb_TOP.DUT), layer (1).
+*Verdi* : Enable +trace_process and +all dumping.
+*Verdi* : End of traversing.
+*Verdi* : Flush all FSDB Files at 0 ps.
+
+Verdi>run
+*Verdi* WARNING: Env/runtime option has specified fsdbfile name as "/users/epadsh/Project/design/inter_1.fsdb". Fsdbfile name in task "waves.fsdb" is ignored.
+*Verdi* : Begin traversing the scope (tb_TOP), layer (0).
+*Verdi* : End of traversing.
+Error: "MUX12.sv", 35: tb_TOP.DUT.u_mux12: at time 0 ps
+MUX SELECT xxxx invalid
+[15000] Issue XOR instr=0x01206032  BR=12 ER=18 N=3
+[175000] FINISH XOR
+[205000] Issue OR  instr=0x01206030  BR=12 ER=18 N=3
+[275000] FINISH OR
+SELECT     = 0000
+RESET_vec  = 011111111111
+rows[BR]   = zz  (?-ACTIVE ????? 2'bzz)
+rows[BR-1] = zz  (?-ACTIVE ????? 2'b10)
+DONE. Open waves.fsdb in Verdi.
+$finish called from file "tb_TOP.sv", line 95.
+$finish at simulation time               325000
+Simulation complete, time is 325000 ps.
+tb_TOP.sv, 95 :     $finish;

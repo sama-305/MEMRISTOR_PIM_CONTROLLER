@@ -1,0 +1,495 @@
+#######################################################################################
+# log primitive debug message of FSDB dumping                                         #
+# This is for R&D to analyze when there are issues happening when FSDB dump           #
+#######################################################################################
+ANF: vcsd_get_serial_mode_status('/users/epadsh/Project/design/simv: undefined symbol: vcsd_get_serial_mode_status')
+ANF: vcsd_enable_sva_success_callback('/users/epadsh/Project/design/simv: undefined symbol: vcsd_enable_sva_success_callback')
+ANF: vcsd_disable_sva_success_callback('/users/epadsh/Project/design/simv: undefined symbol: vcsd_disable_sva_success_callback')
+ANF: vcsd_get_power_scope_name('/users/epadsh/Project/design/simv: undefined symbol: vcsd_get_power_scope_name')
+ANF: vcsd_begin_no_value_var_info('/users/epadsh/Project/design/simv: undefined symbol: vcsd_begin_no_value_var_info')
+ANF: vcsd_end_no_value_var_info('/users/epadsh/Project/design/simv: undefined symbol: vcsd_end_no_value_var_info')
+ANF: vcsd_remove_xprop_merge_mode_callback('/users/epadsh/Project/design/simv: undefined symbol: vcsd_remove_xprop_merge_mode_callback')
+ANF: vhpi_get_cb_info('/users/epadsh/Project/design/simv: undefined symbol: vhpi_get_cb_info')
+ANF: vhpi_free_handle('/users/epadsh/Project/design/simv: undefined symbol: vhpi_free_handle')
+ANF: vhpi_fetch_vcsd_handle('/users/epadsh/Project/design/simv: undefined symbol: vhpi_fetch_vcsd_handle')
+ANF: vhpi_fetch_vpi_handle('/users/epadsh/Project/design/simv: undefined symbol: vhpi_fetch_vpi_handle')
+ANF: vhpi_has_verilog_parent('/users/epadsh/Project/design/simv: undefined symbol: vhpi_has_verilog_parent')
+ANF: vhpi_is_verilog_scope('/users/epadsh/Project/design/simv: undefined symbol: vhpi_is_verilog_scope')
+ANF: scsd_xprop_is_enabled('/users/epadsh/Project/design/simv: undefined symbol: scsd_xprop_is_enabled')
+ANF: scsd_xprop_sig_is_promoted('/users/epadsh/Project/design/simv: undefined symbol: scsd_xprop_sig_is_promoted')
+ANF: scsd_xprop_int_xvalue('/users/epadsh/Project/design/simv: undefined symbol: scsd_xprop_int_xvalue')
+ANF: scsd_xprop_bool_xvalue('/users/epadsh/Project/design/simv: undefined symbol: scsd_xprop_bool_xvalue')
+ANF: scsd_xprop_enum_xvalue('/users/epadsh/Project/design/simv: undefined symbol: scsd_xprop_enum_xvalue')
+ANF: scsd_xprop_register_merge_mode_cb('/users/epadsh/Project/design/simv: undefined symbol: scsd_xprop_register_merge_mode_cb')
+ANF: scsd_xprop_delete_merge_mode_cb('/users/epadsh/Project/design/simv: undefined symbol: scsd_xprop_delete_merge_mode_cb')
+ANF: scsd_xprop_get_merge_mode('/users/epadsh/Project/design/simv: undefined symbol: scsd_xprop_get_merge_mode')
+ANF: scsd_thread_get_info('/users/epadsh/Project/design/simv: undefined symbol: scsd_thread_get_info')
+ANF: scsd_thread_vc_init('/users/epadsh/Project/design/simv: undefined symbol: scsd_thread_vc_init')
+ANF: scsd_master_set_delta_sync_cbk('/users/epadsh/Project/design/simv: undefined symbol: scsd_master_set_delta_sync_cbk')
+ANF: scsd_fgp_get_fsdb_cores('/users/epadsh/Project/design/simv: undefined symbol: scsd_fgp_get_fsdb_cores')
+ANF: scsd_fgp_get_is_cpu_affinity_disabled('/users/epadsh/Project/design/simv: undefined symbol: scsd_fgp_get_is_cpu_affinity_disabled')
+ANF: vhdi_dt_get_type('/users/epadsh/Project/design/simv: undefined symbol: vhdi_dt_get_type')
+ANF: vhdi_dt_get_key('/users/epadsh/Project/design/simv: undefined symbol: vhdi_dt_get_key')
+ANF: vhdi_dt_get_vhdl_enum_info('/users/epadsh/Project/design/simv: undefined symbol: vhdi_dt_get_vhdl_enum_info')
+ANF: vhdi_dt_get_vhdl_physical_info('/users/epadsh/Project/design/simv: undefined symbol: vhdi_dt_get_vhdl_physical_info')
+ANF: vhdi_dt_get_vhdl_array_info('/users/epadsh/Project/design/simv: undefined symbol: vhdi_dt_get_vhdl_array_info')
+ANF: vhdi_dt_get_vhdl_record_info('/users/epadsh/Project/design/simv: undefined symbol: vhdi_dt_get_vhdl_record_info')
+ANF: vhdi_dt_get_vhdl_integer_range_info('/users/epadsh/Project/design/simv: undefined symbol: vhdi_dt_get_vhdl_integer_range_info')
+ANF: vhdi_def_traverse_module('/users/epadsh/Project/design/simv: undefined symbol: vhdi_def_traverse_module')
+ANF: vhdi_def_traverse_scope('/users/epadsh/Project/design/simv: undefined symbol: vhdi_def_traverse_scope')
+ANF: vhdi_def_traverse_variable('/users/epadsh/Project/design/simv: undefined symbol: vhdi_def_traverse_variable')
+ANF: vhdi_def_get_module_id_by_vhpi('/users/epadsh/Project/design/simv: undefined symbol: vhdi_def_get_module_id_by_vhpi')
+ANF: vhdi_def_get_handle_by_module_id('/users/epadsh/Project/design/simv: undefined symbol: vhdi_def_get_handle_by_module_id')
+ANF: vhdi_def_get_variable_info_by_vhpi('/users/epadsh/Project/design/simv: undefined symbol: vhdi_def_get_variable_info_by_vhpi')
+ANF: vhdi_def_free('/users/epadsh/Project/design/simv: undefined symbol: vhdi_def_free')
+ANF: vhdi_ist_traverse_scope('/users/epadsh/Project/design/simv: undefined symbol: vhdi_ist_traverse_scope')
+ANF: vhdi_ist_traverse_variable('/users/epadsh/Project/design/simv: undefined symbol: vhdi_ist_traverse_variable')
+ANF: vhdi_ist_convert_by_vhpi('/users/epadsh/Project/design/simv: undefined symbol: vhdi_ist_convert_by_vhpi')
+ANF: vhdi_ist_clone('/users/epadsh/Project/design/simv: undefined symbol: vhdi_ist_clone')
+ANF: vhdi_ist_free('/users/epadsh/Project/design/simv: undefined symbol: vhdi_ist_free')
+ANF: vhdi_ist_hash_key('/users/epadsh/Project/design/simv: undefined symbol: vhdi_ist_hash_key')
+ANF: vhdi_ist_compare('/users/epadsh/Project/design/simv: undefined symbol: vhdi_ist_compare')
+ANF: vhdi_ist_get_value_addr('/users/epadsh/Project/design/simv: undefined symbol: vhdi_ist_get_value_addr')
+ANF: vhdi_set_scsd_callback('/users/epadsh/Project/design/simv: undefined symbol: vhdi_set_scsd_callback')
+ANF: vhdi_cbk_set_force_callback('/users/epadsh/Project/design/simv: undefined symbol: vhdi_cbk_set_force_callback')
+ANF: vhdi_trigger_init_force('/users/epadsh/Project/design/simv: undefined symbol: vhdi_trigger_init_force')
+ANF: vhdi_ist_check_scsd_callback('/users/epadsh/Project/design/simv: undefined symbol: vhdi_ist_check_scsd_callback')
+ANF: vhdi_ist_add_scsd_callback('/users/epadsh/Project/design/simv: undefined symbol: vhdi_ist_add_scsd_callback')
+ANF: vhdi_ist_remove_scsd_callback('/users/epadsh/Project/design/simv: undefined symbol: vhdi_ist_remove_scsd_callback')
+ANF: vhdi_ist_get_scsd_user_data('/users/epadsh/Project/design/simv: undefined symbol: vhdi_ist_get_scsd_user_data')
+ANF: vhdi_add_time_change_callback('/users/epadsh/Project/design/simv: undefined symbol: vhdi_add_time_change_callback')
+ANF: vhdi_get_real_value_by_value_addr('/users/epadsh/Project/design/simv: undefined symbol: vhdi_get_real_value_by_value_addr')
+ANF: vhdi_get_64_value_by_value_addr('/users/epadsh/Project/design/simv: undefined symbol: vhdi_get_64_value_by_value_addr')
+ANF: vhdi_xprop_inst_is_promoted('/users/epadsh/Project/design/simv: undefined symbol: vhdi_xprop_inst_is_promoted')
+ANF: vdi_ist_convert_by_vhdi('/users/epadsh/Project/design/simv: undefined symbol: vdi_ist_convert_by_vhdi')
+ANF: vhdi_ist_get_module_id('/users/epadsh/Project/design/simv: undefined symbol: vhdi_ist_get_module_id')
+ANF: vhdi_refine_foreign_scope_type('/users/epadsh/Project/design/simv: undefined symbol: vhdi_refine_foreign_scope_type')
+ANF: vhdi_flush_callback('/users/epadsh/Project/design/simv: undefined symbol: vhdi_flush_callback')
+ANF: vhdi_set_orig_name('/users/epadsh/Project/design/simv: undefined symbol: vhdi_set_orig_name')
+ANF: vhdi_set_dump_pt('/users/epadsh/Project/design/simv: undefined symbol: vhdi_set_dump_pt')
+ANF: vhdi_set_int_subtype('/users/epadsh/Project/design/simv: undefined symbol: vhdi_set_int_subtype')
+ANF: vhdi_get_fsdb_option('/users/epadsh/Project/design/simv: undefined symbol: vhdi_get_fsdb_option')
+ANF: vhdi_fgp_get_mode('/users/epadsh/Project/design/simv: undefined symbol: vhdi_fgp_get_mode')
+ANF: vhdi_node_register_composite_var('/users/epadsh/Project/design/simv: undefined symbol: vhdi_node_register_composite_var')
+ANF: vhdi_node_analysis('/users/epadsh/Project/design/simv: undefined symbol: vhdi_node_analysis')
+ANF: vhdi_node_id('/users/epadsh/Project/design/simv: undefined symbol: vhdi_node_id')
+ANF: vhdi_node_ist_check_scsd_callback('/users/epadsh/Project/design/simv: undefined symbol: vhdi_node_ist_check_scsd_callback')
+ANF: vhdi_node_ist_add_scsd_callback('/users/epadsh/Project/design/simv: undefined symbol: vhdi_node_ist_add_scsd_callback')
+ANF: vhdi_node_ist_get_value_addr('/users/epadsh/Project/design/simv: undefined symbol: vhdi_node_ist_get_value_addr')
+ANF: vhdi_enc_def_traverse_module('/users/epadsh/Project/design/simv: undefined symbol: vhdi_enc_def_traverse_module')
+ANF: vhdi_enc_def_traverse_scope('/users/epadsh/Project/design/simv: undefined symbol: vhdi_enc_def_traverse_scope')
+ANF: vhdi_enc_def_traverse_variable('/users/epadsh/Project/design/simv: undefined symbol: vhdi_enc_def_traverse_variable')
+ANF: vhdi_enc_ist_traverse_scope('/users/epadsh/Project/design/simv: undefined symbol: vhdi_enc_ist_traverse_scope')
+ANF: vhdi_enc_ist_traverse_variable('/users/epadsh/Project/design/simv: undefined symbol: vhdi_enc_ist_traverse_variable')
+ANF: vhdi_enc_ist_get_module_id('/users/epadsh/Project/design/simv: undefined symbol: vhdi_enc_ist_get_module_id')
+ANF: vhdi_enc_def_get_handle_by_module_id('/users/epadsh/Project/design/simv: undefined symbol: vhdi_enc_def_get_handle_by_module_id')
+VCS compile option:
+ option[0]: /users/epadsh/Project/design/simv
+ option[1]: -sml=verdi
+ option[2]: +UVM_VERDI_TRACE=UVM_AWARE
+ option[3]: +fsdb+gate=off
+ option[4]: -ucli2Proc
+ option[5]: -ucli
+ option[6]: -l
+ option[7]: /users/epadsh/Project/design/verdiLog/sim.log
+ option[8]: /eda/synopsys/2022-23/RHELx86/VCS_2022.06-SP2/linux64/bin/vcs1
+ option[9]: -Mcc=gcc
+ option[10]: -Mcplusplus=g++
+ option[11]: -Masflags=
+ option[12]: -Mcfl= -pipe -fPIC -O -I/eda/synopsys/2022-23/RHELx86/VCS_2022.06-SP2/include 
+ option[13]: -Mxllcflags=
+ option[14]: -Mxcflags= -pipe -fPIC -I/eda/synopsys/2022-23/RHELx86/VCS_2022.06-SP2/include
+ option[15]: -Mldflags= -rdynamic 
+ option[16]: -Mout=simv
+ option[17]: -Mamsrun=
+ option[18]: -Mvcsaceobjs=
+ option[19]: -Mobjects= /eda/synopsys/2022-23/RHELx86/VCS_2022.06-SP2/linux64/lib/liberrorinf.so /eda/synopsys/2022-23/RHELx86/VCS_2022.06-SP2/linux64/lib/libsnpsmalloc.so /eda/synopsys/2022-23/RHELx86/VCS_2022.06-SP2/linux64/lib/libvfs.so 
+ option[20]: -Mexternalobj=
+ option[21]: -Msaverestoreobj=/eda/synopsys/2022-23/RHELx86/VCS_2022.06-SP2/linux64/lib/vcs_save_restore_new.o
+ option[22]: -Mcrt0=
+ option[23]: -Mcrtn=
+ option[24]: -Mcsrc=
+ option[25]: -Msyslibs=/eda/synopsys/2022-23/RHELx86/VERDI_2022.06-SP2/share/PLI/VCS/LINUX64/pli.a -ldl 
+ option[26]: -uum
+ option[27]: tb_TOP
+ option[28]: -mxunielab
+ option[29]: -uni_make
+ option[30]: -Xhdlxmropt
+ option[31]: -kdb
+ option[32]: -Xufe=2steps
+ option[33]: -debug_access+all
+ option[34]: +vpi
+ option[35]: +vcsd1
+ option[36]: +itf+/eda/synopsys/2022-23/RHELx86/VCS_2022.06-SP2/linux64/lib/vcsdp_lite.tab
+ option[37]: -full64
+ option[38]: -uum
+ option[39]: -elaboration_options=/tmp/vcs_20251112090950_3034242/elaboptfile_3034242
+ option[40]: -full64
+ option[41]: -picarchive
+ option[42]: -P
+ option[43]: /eda/synopsys/2022-23/RHELx86/VERDI_2022.06-SP2/share/PLI/VCS/LINUX64/verdi.tab
+ option[44]: -fsdb
+ option[45]: -VHDLelab=-mxunielab -uni_make -nc -Xhdlxmropt -kdb -uum -elaboration_options /tmp/vcs_20251112090950_3034242/elaboptfile_3034242 -picarchive -fsdb -debug_acc_options all 
+ option[46]: -gen_obj
+ option[47]: -f
+ option[48]: simv.daidir/mxopt.db
+ option[49]: -load
+ option[50]: /eda/synopsys/2022-23/RHELx86/VERDI_2022.06-SP2/share/PLI/VCS/LINUX64/libnovas.so:FSDBDumpCmd
+Chronologic Simulation VCS Release T-2022.06-SP2_Full64
+Linux 4.18.0-553.54.1.el8_10.x86_64 #1 SMP Sat May 17 16:41:33 EDT 2025 x86_64
+CPU cores: 12
+Limit information:
+======================================
+cputime		unlimited
+filesize		unlimited
+datasize		unlimited
+stacksize		8195 kbytes
+coredumpsize		1 kbytes
+memoryuse		unlimited
+vmemoryuse		unlimited
+descriptors		262144
+memorylocked		64 kbytes
+maxproc		255066
+======================================
+(Special)Runtime environment variables:
+
+Runtime environment variables:
+VCS_TARGET_ARCH=amd64
+LC_ALL=C
+LS_COLORS=rs=0:di=38;5;33:ln=38;5;51:mh=00:pi=40;38;5;11:so=38;5;13:do=38;5;5:bd=48;5;232;38;5;11:cd=48;5;232;38;5;3:or=48;5;232;38;5;9:mi=01;05;37;41:su=48;5;196;38;5;15:sg=48;5;11;38;5;16:ca=48;5;196;38;5;226:tw=48;5;10;38;5;16:ow=48;5;10;38;5;21:st=48;5;21;38;5;15:ex=38;5;40:*.tar=38;5;9:*.tgz=38;5;9:*.arc=38;5;9:*.arj=38;5;9:*.taz=38;5;9:*.lha=38;5;9:*.lz4=38;5;9:*.lzh=38;5;9:*.lzma=38;5;9:*.tlz=38;5;9:*.txz=38;5;9:*.tzo=38;5;9:*.t7z=38;5;9:*.zip=38;5;9:*.z=38;5;9:*.dz=38;5;9:*.gz=38;5;9:*.lrz=38;5;9:*.lz=38;5;9:*.lzo=38;5;9:*.xz=38;5;9:*.zst=38;5;9:*.tzst=38;5;9:*.bz2=38;5;9:*.bz=38;5;9:*.tbz=38;5;9:*.tbz2=38;5;9:*.tz=38;5;9:*.deb=38;5;9:*.rpm=38;5;9:*.jar=38;5;9:*.war=38;5;9:*.ear=38;5;9:*.sar=38;5;9:*.rar=38;5;9:*.alz=38;5;9:*.ace=38;5;9:*.zoo=38;5;9:*.cpio=38;5;9:*.7z=38;5;9:*.rz=38;5;9:*.cab=38;5;9:*.wim=38;5;9:*.swm=38;5;9:*.dwm=38;5;9:*.esd=38;5;9:*.jpg=38;5;13:*.jpeg=38;5;13:*.mjpg=38;5;13:*.mjpeg=38;5;13:*.gif=38;5;13:*.bmp=38;5;13:*.pbm=38;5;13:*.pgm=38;5;13:*.ppm=38;5;13:*.tga=38;5;13:*.xbm=38;5;13:*.xpm=38;5;13:*.tif=38;5;13:*.tiff=38;5;13:*.png=38;5;13:*.svg=38;5;13:*.svgz=38;5;13:*.mng=38;5;13:*.pcx=38;5;13:*.mov=38;5;13:*.mpg=38;5;13:*.mpeg=38;5;13:*.m2v=38;5;13:*.mkv=38;5;13:*.webm=38;5;13:*.ogm=38;5;13:*.mp4=38;5;13:*.m4v=38;5;13:*.mp4v=38;5;13:*.vob=38;5;13:*.qt=38;5;13:*.nuv=38;5;13:*.wmv=38;5;13:*.asf=38;5;13:*.rm=38;5;13:*.rmvb=38;5;13:*.flc=38;5;13:*.avi=38;5;13:*.fli=38;5;13:*.flv=38;5;13:*.gl=38;5;13:*.dl=38;5;13:*.xcf=38;5;13:*.xwd=38;5;13:*.yuv=38;5;13:*.cgm=38;5;13:*.emf=38;5;13:*.ogv=38;5;13:*.ogx=38;5;13:*.aac=38;5;45:*.au=38;5;45:*.flac=38;5;45:*.m4a=38;5;45:*.mid=38;5;45:*.midi=38;5;45:*.mka=38;5;45:*.mp3=38;5;45:*.mpc=38;5;45:*.ogg=38;5;45:*.ra=38;5;45:*.wav=38;5;45:*.oga=38;5;45:*.opus=38;5;45:*.spx=38;5;45:*.xspf=38;5;45:
+LD_LIBRARY_PATH=/usr/dt/lib/:/usr/openwin/lib:/usr/local/lib:/eda/synopsys/2022-23/RHELx86/LC_2022.12linux64/lc/shlib
+HOSTTYPE=x86_64-linux
+ARCH1=LINUX.64
+SNPS_PSIM_XA=/eda/synopsys/2022-23/RHELx86/PRIMESIM-XA_2022.06-SP2
+SNPS_PT=/eda/synopsys/2022-23/RHELx86/PT_2022.12
+SYS_INST_DIR=/eda/synopsys/2022-23/RHELx86/VERDI_2022.06-SP2
+ICV_RSH_COMMAND=ssh
+XDG_MENU_PREFIX=gnome-
+DESIGNWARE_HOME=/eda/synopsys/2022-23/RHELx86/VC-VIP-SOC_2022.12
+COWARE_CXX_COMPILER=gcc-9.2-64
+SNPS_VIEW_CONFIG_PATH=/users/epadsh/.synopsys/viewconfig:/eda/synopsys/2022-23/RHELx86/VIRT-PROTO_2022.06-2/SLS/linux/IP:/eda/synopsys/2022-23/RHELx86/VIRT-PROTO_2022.06-2/SLS/linux/common/etc/viewconfig
+SG_HTML_BROWSER=/usr/bin/firefox
+LANG=C
+DRCTEMPDIR=/tmp/epadshdrc
+GDM_LANG=en_US.UTF-8
+SNPS_VP_COMPILER=gcc-9.2
+SILVER_HOME=/eda/synopsys/2022-23/RHELx86/SILVER-TW_2022.12
+POWREP_HOME=/eda/synopsys/2022-23/RHELx86/POWER-REPLAY_2022.06-SP2
+MANAGERPID=328956
+DISPLAY=:7
+HOSTNAME=vlsi-venus62
+SYNOPSYS_TMAX=/eda/synopsys/2022-23/RHELx86/TMAX_2022.12
+VCS_STACK_EXEC=true
+INVOCATION_ID=fd1466ed3d0e400e9fe16f1b6b239054
+SNPS_SFPGA=/eda/synopsys/2022-23/RHELx86/SFPGA_2022.09-SP2/fpga/
+SNPS_SILVER_TW=/eda/synopsys/2022-23/RHELx86/SILVER-TW_2022.12
+SNPS_3DIC=/eda/synopsys/2022-23/RHELx86/3DIC_2022.12
+SNPS_IDENTIFY=/eda/synopsys/2022-23/RHELx86/SFPGA_2022.09-SP2/identify/
+SNPS_RAPHAEL=/eda/synopsys/2022-23/RHELx86/RAPHAEL_2022.12
+SYNOPSYS_SYSTYPE=LINUX.64
+COWAREHT=linux
+COLORTERM=truecolor
+SNPS_LC=/eda/synopsys/2022-23/RHELx86/LC_2022.12
+SYN_PRIMESHIELD=/eda/synopsys/2022-23/RHELx86/PRIMESHIELD_2022.12
+USERNAME=epadsh
+SNPS_PSIM_RA=/eda/synopsys/2022-23/RHELx86/PSIM-RA_2022.06-SP2a
+KDEDIRS=/usr
+CDS_Netlisting_Mode=Analog
+SNPS_PWA=/eda/synopsys/2022-23/RHELx86/PWA_2022.12
+VENDOR=unknown
+MACHTYPE=x86_64
+STDB=/users/epadsh/STDB
+XDG_VTNR=11
+SSH_AUTH_SOCK=/run/user/5222/keyring/ssh
+ECLIPSE_VERSION=4.22
+PCTHOME=/eda/synopsys/2022-23/RHELx86/VIRT-PROTO_2022.06-2/SLS/linux/pc
+S_COLORS=auto
+SNPS_SPE=/eda/synopsys/2022-23/RHELx86/SEN-PROC-EXP_2022.12
+OSTYPE=linux
+SNPS_VC_PS=/eda/synopsys/2022-23/RHELx86/VC-PS_2022.06-SP2
+SYNOPSYS_SYN_ROOT=/eda/synopsys/2022-23/RHELx86/SYN_2022.12
+SNPS_VERDI=/eda/synopsys/2022-23/RHELx86/VERDI_2022.06-SP2
+XDG_SESSION_ID=156
+NOVAS_SYNC_MOTIF_DISP=
+DMW_RSH_PATH=/usr/bin/ssh
+SNPS_SLITHO=/eda/synopsys/2022-23/RHELx86/SLITHO_2022.12
+USER=epadsh
+DESKTOP_SESSION=gnome
+XA_64=1
+SNPS_VDK_HOME=/eda/synopsys/2022-23/RHELx86/VIRT-PROTO_2022.06-2/SLS/linux/../../VDK
+VCS_EXEC_DONE=1
+COWAREDOC_INSTALLED_AT=/eda/synopsys/2022-23/RHELx86/VIRT-PROTO_2022.06-2/SLS/linux/../../Documentation
+SYNOPSYS_LC_ROOT=/eda/synopsys/2022-23/RHELx86/LC_2022.03-SP5/
+WAYLAND_DISPLAY=wayland-0
+GNOME_TERMINAL_SCREEN=/org/gnome/Terminal/screen/ac76850e_a80c_470f_83fc_1916b24cb3d3
+GROUP=mail
+VCPS_HOME=/eda/synopsys/2022-23/RHELx86/VC-PS_2022.06-SP2
+SNPS_VP_IPDIR=/eda/synopsys/2022-23/RHELx86/VIRT-PROTO_2022.06-2/IP
+PWD=/users/epadsh/Project/design
+SG_PDF_VIEWER=/usr/bin/xpdf
+SNPS_VC=/eda/synopsys/2022-23/RHELx86/VC-STATIC_2022.06-SP2
+SNPS_ICV=/eda/synopsys/2022-23/RHELx86/ICV_2022.12
+SSH_ASKPASS=/usr/libexec/openssh/gnome-ssh-askpass
+HOME=/users/epadsh
+SNPS_SILICON_WB=/eda/synopsys/2022-23/RHELx86/SILICON-WB_2022.12
+SNPS_VP=/eda/synopsys/2022-23/RHELx86/VIRT-PROTO_2022.06-2
+JOURNAL_STREAM=9:102407366
+SNPS_POWER_REPLAY=/eda/synopsys/2022-23/RHELx86/POWER-REPLAY_2022.06-SP2
+HOST=vlsi-venus62
+SYN_PPOWER=/eda/synopsys/2022-23/RHELx86/PRIMEPOWER_2022.12
+VCS_PATHMAP_PRELOAD_DONE=1
+SNPS_ESP=/eda/synopsys/2022-23/RHELx86/ESP_2022.12
+XNLSPATH=/eda/synopsys/2022-23/RHELx86/VERDI_2022.06-SP2/etc/access/nls
+XDG_SESSION_TYPE=wayland
+SNPS_CWV=/eda/synopsys/2022-23/RHELx86/CUSTOM-WV_2022.06-SP2
+XDG_DATA_DIRS=/users/epadsh/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share/:/usr/share/
+LYNX_HOME=/eda/synopsys/2022-23/RHELx86/LYNXNXT_2022.12
+XDG_SESSION_DESKTOP=gnome
+SNPS_TAURUS_MD=/eda/synopsys/2022-23/RHELx86/TAURUS-MD_2022.12
+DBUS_STARTER_ADDRESS=unix:path=/run/user/5222/bus,guid=9c49b4372f5ba9c4aaaa5d0a69132b8a
+SKIP_CDS_DIALOG=
+STROOT=/eda/synopsys/2022-23/RHELx86/SENTAURUS_2022.12
+SPS_XFONT_PATH=/eda/synopsys/2022-23/RHELx86/VERDI_2022.06-SP2/XFont
+SNPS_TMAX=/eda/synopsys/2022-23/RHELx86/TMAX_2022.12
+SNPS_QCAP=/eda/synopsys/2022-23/RHELx86/QUICKCAP_2022.12
+SNPS_Z01X=/eda/synopsys/2022-23/RHELx86/Z01X_2022.06-SP2
+COWARE_JRE=/eda/synopsys/2022-23/RHELx86/VIRT-PROTO_2022.06-2/SLS/linux/../linux/java
+ICV_INCLUDES=/eda/synopsys/2022-23/RHELx86/ICV_2022.12/include
+SNPS_TESTMAX_ALE=/eda/synopsys/2022-23/RHELx86/TESTMAX-ALE_2022.12
+SNPS_VC_EXE_MAN=/eda/synopsys/2022-23/RHELx86/VC-EXE-MAN_2022.06-SP2
+NOVAS_HOME=/eda/synopsys/2022-23/RHELx86/VERDI_2022.06-SP2
+SNPS_VP_PRODUCT=PA-Elite
+SNPS_LYNXNXT=/eda/synopsys/2022-23/RHELx86/LYNXNXT_2022.12
+SNPS_EUCLIDE=/eda/synopsys/2022-23/RHELx86/EUCLIDE_2022.06-SP2
+SNPS_RTL_ARCH=/eda/synopsys/2022-23/RHELx86/RTL-ARCH_2022.12
+SYN_PROTOCOMP=/eda/synopsys/2022-23/RHELx86/PROTOCOMP_2022.12
+VC_STATIC_HOME=/eda/synopsys/2022-23/RHELx86/VC-STATIC_2022.06-SP2
+MAIL=/var/spool/mail/epadsh
+SNPS_VP_UBUNTU=
+LD_NOVERSION=1
+QT_PLUGIN_PATH=/eda/synopsys/2022-23/RHELx86/VERDI_2022.06-SP2/platform/LINUXAMD64/lib/Qt/plugins
+VTE_VERSION=5204
+SHELL=/bin/tcsh
+TERM=vt100
+SNPS_CERTITUDE=/eda/synopsys/2022-23/RHELx86/CERTITUDE_2022.06-SP2
+QT_IM_MODULE=ibus
+XMODIFIERS=@im=none
+LM_LICENSE_FILE=27019@132.68.59.69:27019@132.68.59.79
+DBUS_STARTER_BUS_TYPE=session
+ICV_HOME_DIR=/eda/synopsys/2022-23/RHELx86/ICV_2022.12
+CDS_AUTO_64BIT=ALL
+SYNOPSYS_ESP_ROOT=/eda/synopsys/2022-23/RHELx86/ESP_2022.12
+VERDI3_NEW_INTERACTIVE_DEBUG=
+XDG_CURRENT_DESKTOP=GNOME
+STAR_RCXT_HOME_DIR=/eda/synopsys/2022-23/RHELx86/STARRC_2022.12
+SNPS_ICC2=/eda/synopsys/2022-23/RHELx86/ICC2_2022.12
+COWARE_AUX_BIN=/eda/synopsys/2022-23/RHELx86/VIRT-PROTO_2022.06-2/SLS/linux/common/bin
+ZOIXHOME=/eda/synopsys/2022-23/RHELx86/Z01X_2022.06-SP2
+GNOME_TERMINAL_SERVICE=:1.98
+SNPS_VC_FSM=/eda/synopsys/2022-23/RHELx86/VC-FSM_2022.06-SP2
+SNPS_VP_HTYPE=linux
+VERDI_HOME=/eda/synopsys/2022-23/RHELx86/VERDI_2022.06-SP2
+XDG_SEAT=seat0
+SHLVL=2
+SNPS_PRIMELIB=/eda/synopsys/2022-23/RHELx86/PRIMELIB_2022.12
+MANPATH=.:/usr/man:/usr/openwin/share/man:/usr/share/man:/usr/local/manL:/usr/local/man:/hio/gnu/xemacs/man:/usr/dt/share/man:/usr/java1.2/man:/eda/synopsys/2022-23/RHELx86/ESP_2022.12/doc/esp/man:/eda/synopsys/2022-23/RHELx86/FM_2022.12/doc/fm/man:/eda/synopsys/2022-23/RHELx86/ICC2_2022.12/doc/ICC2/man:/eda/synopsys/2022-23/RHELx86/LC_2022.12/doc/syn/man:/eda/synopsys/2022-23/RHELx86/PT_2022.12/doc/pt/man:/eda/synopsys/2022-23/RHELx86/SYN_2022.12/doc/syn/man:/eda/synopsys/2022-23/RHELx86/VCS_2022.06-SP2/doc/man
+SPS_FONT_PATH=/eda/synopsys/2022-23/RHELx86/VERDI_2022.06-SP2/font
+SNPS_RAPHAEL_FX=/eda/synopsys/2022-23/RHELx86/RAPHAEL-FX_2022.12
+COWAREHOME=/eda/synopsys/2022-23/RHELx86/VIRT-PROTO_2022.06-2/SLS/linux
+SNPS_FC=/eda/synopsys/2022-23/RHELx86/FS-COMPILER_2022.12
+SNPS_STARRC=/eda/synopsys/2022-23/RHELx86/STARRC_2022.12
+SNPS_FM=/eda/synopsys/2022-23/RHELx86/FM_2022.12
+SNPS_CT=/eda/synopsys/2022-23/RHELx86/CORETOOLS_2022.12
+GDMSESSION=gnome
+VERDI_ORIGNAL_LD_LIBRARY_PATH=/usr/dt/lib/:/usr/openwin/lib:/usr/local/lib:/eda/synopsys/2022-23/RHELx86/LC_2022.12linux64/lc/shlib
+GNOME_DESKTOP_SESSION_ID=this-is-deprecated
+LOGNAME=epadsh
+SNPS_ICVWB=/eda/synopsys/2022-23/RHELx86/ICVWB_2022.12
+DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/5222/bus,guid=9c49b4372f5ba9c4aaaa5d0a69132b8a
+SPS_RGB_PATH=/eda/synopsys/2022-23/RHELx86/VERDI_2022.06-SP2/etc/rgb
+XDG_RUNTIME_DIR=/run/user/5222
+XAUTHORITY=/run/user/5222/.mutter-Xwaylandauth.5TEAG3
+SNPS_TAURUS_TS4=/eda/synopsys/2022-23/RHELx86/TAURUS-TS4_2022.12
+STRELEASE=current
+MALLOC_ARENA_MAX=1
+PATH=/eda/synopsys/2022-23/RHELx86/VIRT-PROTO_2022.06-2/SLS/linux/pc/bin:/eda/synopsys/2022-23/RHELx86/VIRT-PROTO_2022.06-2/SLS/linux/tools/bin:/usr/local/bin:/usr/ucb:/usr/openwin/bin:/bin:/usr/bin:/usr/lib:/usr/etc:/sbin:/usr/sbin:/local/bin:/usr/5bin:/usr/bin/X11:.:/eda/synopsys/2022-23/RHELx86/3DIC_2022.12/bin:/eda/synopsys/2022-23/RHELx86/CERTITUDE_2022.06-SP2/platforms/linux/bin:/eda/synopsys/2022-23/RHELx86/CORETOOLS_2022.12/bin:/eda/synopsys/2022-23/RHELx86/CUSTOM-WV_2022.06-SP2/bin:/eda/synopsys/2022-23/RHELx86/CUSTOM-WV_2022.06-SP2/bin:/eda/synopsys/2022-23/RHELx86/ESP_2022.12/bin:/eda/synopsys/2022-23/RHELx86/EUCLIDE_2022.06-SP2/Eclipse_4.22/linux.gtk.x86_64/eclipse/bin:/eda/synopsys/2022-23/RHELx86/FM_2022.12/bin:/eda/synopsys/2022-23/RHELx86/FS-COMPILER_2022.12/bin:/eda/synopsys/2022-23/RHELx86/ICC2_2022.12/bin:/eda/synopsys/2022-23/RHELx86/ICVWB_2022.12/bin:/eda/synopsys/2022-23/RHELx86/ICV_2022.12/bin/LINUX.64:/eda/synopsys/2022-23/RHELx86/LC_2022.12/bin:/eda/synopsys/2022-23/RHELx86/LYNXNXT_2022.12/automation/bin:/eda/synopsys/2022-23/RHELx86/NT_2022.03-SP5/bin:/eda/synopsys/2022-23/RHELx86/PT_2022.12/bin:/eda/synopsys/2022-23/RHELx86/POWER-REPLAY_2022.06-SP2/bin:/eda/synopsys/2022-23/RHELx86/PRIMELIB_2022.12/bin:/eda/synopsys/2022-23/RHELx86/PRIMEPOWER_2022.12/bin:/eda/synopsys/2022-23/RHELx86/PRIMESHIELD_2022.12/bin:/eda/synopsys/2022-23/RHELx86/PRIMESIM-XA_2022.06-SP2/bin:/eda/synopsys/2022-23/RHELx86/PROTOCOMP_2022.12/bin:/eda/synopsys/2022-23/RHELx86/PSIM-RA_2022.06-SP2a/bin:/eda/synopsys/2022-23/RHELx86/PWA_2022.12/bin:/eda/synopsys/2022-23/RHELx86/QUICKCAP_2022.12/bin:/eda/synopsys/2022-23/RHELx86/RAPHAEL-FX_2022.12/bin:/eda/synopsys/2022-23/RHELx86/RAPHAEL_2022.12/bin:/eda/synopsys/2022-23/RHELx86/RTL-ARCH_2022.12/bin:/eda/synopsys/2022-23/RHELx86/SEN-PROC-EXP_2022.12/bin:/eda/synopsys/2022-23/RHELx86/SENTAURUS-PCM_2022.09/bin:/eda/synopsys/2022-23/RHELx86/SENTAURUS_2022.12/bin:/eda/synopsys/2022-23/RHELx86/SFPGA_2022.09-SP2/fpga//bin:/eda/synopsys/2022-23/RHELx86/SFPGA_2022.09-SP2/identify//bin:/eda/synopsys/2022-23/RHELx86/SILICON-WB_2022.12/bin:/eda/synopsys/2022-23/RHELx86/SILVER-TW_2022.12/SilverLinuxDist_U-2022.12/bin:/eda/synopsys/2022-23/RHELx86/SILVER-TW_2022.12/TestWeaverLinuxDist_U-2022.12/bin:/eda/synopsys/2022-23/RHELx86/SLITHO_2022.12/bin:/eda/synopsys/2022-23/RHELx86/SPYGLASS_2022.06-SP2/SPYGLASS_HOME/bin:/eda/synopsys/2022-23/RHELx86/STARRC_2022.12/bin:/eda/synopsys/2022-23/RHELx86/SYN_2022.12/bin:/eda/synopsys/2022-23/RHELx86/TAURUS-MD_2022.12/bin:/eda/synopsys/2022-23/RHELx86/TAURUS-TS4_2022.12/bin:/eda/synopsys/2022-23/RHELx86/TESTMAX-ALE_2022.12/bin:/eda/synopsys/2022-23/RHELx86/TESTMAX_2022.12/bin:/eda/synopsys/2022-23/RHELx86/TMAX_2022.12/bin:/eda/synopsys/2022-23/RHELx86/VC-EXE-MAN_2022.06-SP2/VMS/bin:/eda/synopsys/2022-23/RHELx86/VC-FSM_2022.06-SP2/bin:/eda/synopsys/2022-23/RHELx86/VC-PS_2022.06-SP2/bin:/eda/synopsys/2022-23/RHELx86/VC-STATIC_2022.06-SP2/bin:/eda/synopsys/2022-23/RHELx86/VC-VIP-SOC_2022.12/bin:/eda/synopsys/2022-23/RHELx86/VCS_2022.06-SP2/bin:/eda/synopsys/2022-23/RHELx86/VERDI_2022.06-SP2/bin:/eda/synopsys/2022-23/RHELx86/VTRAN_2022.12/bin:/eda/synopsys/2022-23/RHELx86/Z01X_2022.06-SP2/bin
+VCS_HOME=/eda/synopsys/2022-23/RHELx86/VCS_2022.06-SP2
+SNPS_TESTMAX=/eda/synopsys/2022-23/RHELx86/TESTMAX_2022.12
+SNPS_SYN=/eda/synopsys/2022-23/RHELx86/SYN_2022.12
+COWARE_MONITORS_PATH=/users/epadsh/.synopsys/monitors:/eda/synopsys/2022-23/RHELx86/VIRT-PROTO_2022.06-2/SLS/linux/IP
+SNPS_VTRAN=/eda/synopsys/2022-23/RHELx86/VTRAN_2022.12
+SNPS_SENTAURUS_PCM=/eda/synopsys/2022-23/RHELx86/SENTAURUS-PCM_2022.09
+SNPS_VP_HOME=/eda/synopsys/2022-23/RHELx86/VIRT-PROTO_2022.06-2/SLS/linux
+SNPS_VP_RELEASE=T-2022.06
+SYS_PROG_NAME=verdi
+SPYGLASS_HOME=/eda/synopsys/2022-23/RHELx86/SPYGLASS_2022.06-SP2/SPYGLASS_HOME
+NOVASHLPPATH=/eda/synopsys/2022-23/RHELx86/VERDI_2022.06-SP2/doc
+LESSOPEN=||/usr/bin/lesspipe.sh %s
+SNPS_NT=/eda/synopsys/2022-23/RHELx86/NT_2022.03-SP5
+NOVAS_LC_ALL=C
+SIMV_DAIDIR_PATH=/users/epadsh/Project/design/./simv.daidir
+NOVAS_SIGNAL_BASE_EXTRACTION=1
+SIGNAL_BASE_EXTRACTION=1
+NOVAS_VERDI_SVTB_BETA=1
+VERDI_SVTB_BETA=1
+NOVAS_VERDI_SVTB_ALPHA=1
+VERDI_SVTB_ALPHA=1
+NOVAS_VERDI_TB_HT=1
+VERDI_TB_HT=1
+NOVAS_WAVE_REDRAW_ALLVC=1
+WAVE_REDRAW_ALLVC=1
+NOVAS_TCL_LIBRARY=/eda/synopsys/2022-23/RHELx86/VERDI_2022.06-SP2/etc/access/tcl86_library
+TCL_LIBRARY=/eda/synopsys/2022-23/RHELx86/VERDI_2022.06-SP2/etc/access/tcl86_library
+XKEYSYMDB=/eda/synopsys/2022-23/RHELx86/VERDI_2022.06-SP2/etc/access/XKeysymDB2.1
+XLOCALEDIR=/eda/synopsys/2022-23/RHELx86/VERDI_2022.06-SP2/etc/access/locale
+NOVAS_SIGNAL_BASED_BA=0
+SIGNAL_BASED_BA=0
+SNPS_SIM_DEFAULT_GUI=verdi
+FSDB_FILE=/users/epadsh/Project/design/inter.fsdb
+VCS_UCLI_STDIN_BLOCKING=1
+FSDB_VHDL_PROTECTED=1
+FSDB_RD_IR_ENABLE=1
+FSDB_SVA_STATUS=1
+VCS_STOP_SAFE=1
+DVE_SIM_SELECT_LOOP=on
+FLEXLM_BORROWFILE=/users/epadsh/.vlsi-venus62-borrow.txt
+Runtime command line arguments:
+argv[0]=/users/epadsh/Project/design/simv
+argv[1]=-sml=verdi
+argv[2]=+UVM_VERDI_TRACE=UVM_AWARE
+argv[3]=+fsdb+gate=off
+argv[4]=-ucli2Proc
+argv[5]=-ucli
+argv[6]=-l
+argv[7]=/users/epadsh/Project/design/verdiLog/sim.log
+364 profile - 100
+          CPU/Mem usage: 0.000 sys,  0.030 user,  303.66M mem
+365 Elapsed time:    0:00:00    Wed Nov 12 11:10:01 2025
+366 User CPU time used: 0 seconds
+367 System CPU time used: 0 seconds
+368 pliAppInit
+369 ndpGetenv(FSDB_FILE): /users/epadsh/Project/design/inter.fsdb
+370 ndpGetenv(FSDB_SVA_STATUS): 1
+371 ndpGetenv(FSDB_VHDL_PROTECTED): 1
+372 [SC]Init: MemoryConsumed=0.00MB ElapsedTime=0hour 0min. 0sec.
+373 FSDB_GATE & FSDB_RTL is disabled.
+374 FSDB_ALIAS_ARRAY_ELEM is set to 4294967295.
+375 Enable Parallel Dumping.
+376 pliAppMiscSet: New Sim Round
+377 pliEntryInit
+378 LIBSSCORE=found /eda/synopsys/2022-23/RHELx86/VERDI_2022.06-SP2/share/PLI/lib/LINUXAMD64/libsscore_vcs202206.so through $NOVAS_HOME setting.
+379 FSDB Dumper for VCS, Release Verdi_T-2022.06-SP2, Linux x86_64/64bit, 11/22/2022
+380 (C) 1996 - 2022 by Synopsys, Inc.
+381 sps_tcl_fsdbDumpfile_main at 0
+382 argv[0]: /users/epadsh/Project/design/inter.fsdb
+383 *Verdi* : Create FSDB file '/users/epadsh/Project/design/inter.fsdb'
+384 [spi_vcs_vd_ppi_create_root]: no upf option
+385 compile option from '/users/epadsh/Project/design/simv.daidir/vcs_rebuild'.
+386   "vcs '-kdb' '-debug_access+all' '-full64' 'tb_TOP' "-Xrebuild" "-makedepends=Makefile.Msimdepends""
+387   "gmake -f Makefile.Msimdepends"
+388   "vcs '-kdb' '-debug_access+all' '-full64' 'tb_TOP' 2>&1"
+389 sps_tcl_fsdbDumpflush_vd_main at 0 : N/A(0)
+390 *Verdi* : Flush all FSDB Files at 0 ps.
+391 sps_tcl_fsdbDumpflush_vd_main at 0 : N/A(0)
+392 *Verdi* : Flush all FSDB Files at 0 ps.
+393 DVDI_is_vir_unload_enabled is enable
+394 FSDB_VCS_ENABLE_NATIVE_VC is enable
+395 sps_tcl_fsdbDumpvars_vd_main
+396 argv[0]: 1
+397 argv[1]: tb_TOP.DUT
+398 argv[2]: +all
+399 argv[3]: +trace_process
+400 *Verdi* : Begin traversing the scope (tb_TOP.DUT), layer (1).
+401 *Verdi* : Enable +trace_process and +all dumping.
+402 *Verdi* : End of traversing.
+403 pliAppHDL_DumpVarComplete traverse var: profile - 
+          CPU/Mem usage: 0.010 sys,  0.040 user,  421.42M mem
+                   incr: 0.000 sys,  0.000 user,  3.25M mem
+                   accu: 0.000 sys,  0.000 user,  3.25M mem
+              accu incr: 0.000 sys,  0.000 user,  3.25M mem
+
+          Count usage: 556 var,  556 idcode,  45 callback
+                 incr: 556 var,  556 idcode,  45 callback
+                 accu: 556 var,  556 idcode,  45 callback
+            accu incr: 556 var,  556 idcode,  45 callback
+404 Elapsed time:    0:00:18    Wed Nov 12 11:10:19 2025
+405 User CPU time used: 0 seconds
+406 System CPU time used: 0 seconds
+407 pliAppHDL_DumpVarComplete: profile - 
+          CPU/Mem usage: 0.010 sys,  0.040 user,  422.60M mem
+                   incr: 0.000 sys,  0.000 user,  1.19M mem
+                   accu: 0.000 sys,  0.000 user,  4.44M mem
+              accu incr: 0.000 sys,  0.000 user,  1.19M mem
+
+          Count usage: 556 var,  556 idcode,  45 callback
+                 incr: 0 var,  0 idcode,  0 callback
+                 accu: 556 var,  556 idcode,  45 callback
+            accu incr: 0 var,  0 idcode,  0 callback
+408 Elapsed time:    0:00:18    Wed Nov 12 11:10:19 2025
+409 User CPU time used: 0 seconds
+410 System CPU time used: 0 seconds
+411 sps_tcl_fsdbDumpflush_vd_main at 0 : N/A(0)
+412 *Verdi* : Flush all FSDB Files at 0 ps.
+413 sps_call_fsdbDumpfile_main at 0 : tb_TOP.sv(33)
+414 argv[0]: (waves.fsdb)
+415 *Verdi* WARNING: Env/runtime option has specified fsdbfile name as "/users/epadsh/Project/design/inter.fsdb". Fsdbfile name in task "waves.fsdb" is ignored.
+416 sps_call_fsdbDumpvars_vd_main at 0 : tb_TOP.sv(34)
+417 argv[0]: (0)
+418 argv[1]: (handle) tb_TOP
+419 *Verdi* : Begin traversing the scope (tb_TOP), layer (0).
+420 *Verdi* : End of traversing.
+421 pliAppHDL_DumpVarComplete traverse var: profile - 
+          CPU/Mem usage: 0.150 sys,  0.330 user,  424.91M mem
+                   incr: 0.000 sys,  0.000 user,  0.14M mem
+                   accu: 0.000 sys,  0.000 user,  0.14M mem
+              accu incr: 0.000 sys,  0.000 user,  0.14M mem
+
+          Count usage: 778 var,  734 idcode,  204 callback
+                 incr: 222 var,  178 idcode,  159 callback
+                 accu: 222 var,  178 idcode,  159 callback
+            accu incr: 222 var,  178 idcode,  159 callback
+422 Elapsed time:    0:00:23    Wed Nov 12 11:10:24 2025
+423 User CPU time used: 0 seconds
+424 System CPU time used: 0 seconds
+425 pliAppHDL_DumpVarComplete: profile - 
+          CPU/Mem usage: 0.150 sys,  0.330 user,  424.91M mem
+                   incr: 0.000 sys,  0.000 user,  0.00M mem
+                   accu: 0.000 sys,  0.000 user,  0.14M mem
+              accu incr: 0.000 sys,  0.000 user,  0.00M mem
+
+          Count usage: 778 var,  734 idcode,  204 callback
+                 incr: 0 var,  0 idcode,  0 callback
+                 accu: 222 var,  178 idcode,  159 callback
+            accu incr: 0 var,  0 idcode,  0 callback
+426 Elapsed time:    0:00:23    Wed Nov 12 11:10:24 2025
+427 User CPU time used: 0 seconds
+428 System CPU time used: 0 seconds
+429 sps_tcl_fsdbDumpflush_vd_main at 3095000 : N/A(0)
+430 *Verdi* : Flush all FSDB Files at 3,095,000 ps.
+431 End of simulation at 3095000
+432 Memory usage: 427.291 M
+433 Maximum resident set size: 198 MB
+434 Hard page faults: 4
+435 Soft page faults: 6883
+436 Elapsed time:    0:29:11    Wed Nov 12 11:39:12 2025
+437 User CPU time used: 1 seconds
+438 System CPU time used: 0 seconds
+439 Begin FSDB profile info:
+440 FSDB Writer : bc1(1944) bcn(16540) mtf/stf(0/4)
+FSDB Writer elapsed time : flush(0.029938) io wait(0.000000) theadpool wait(0.000000)
+FSDB Writer cpu time : MT Compression : 0
+441 End FSDB profile info
+442 FSDB closed. Name: /users/epadsh/Project/design/inter.fsdb Size: 26151
+443 Parallel profile     - ProducerThread:1 ConsumerThread:1 Buffer:64MB
+444                      - BlockUsed:1 Acquire:17832 BufferUsed:499712
+445                      - Flush:9 Expand:0 ProducerWait:0 ConsumerWait:0
+446                      - MainProducerTime:2.387945695 TotalConsumerTime:0.000000000
+447                      - ElapsedTime:1750.708550000
+448 Producer   0 profile - BlockUsed:1 Acquire:17832 BufferUsed:499712
+449 Consumer   0 profile - Affinity:-1 CPUTime:0.000000000 LifeTime:0.000000000 (-nan%)
+450                      - BlockUsed:1 Acquire:17832 BufferUsed:499712
+451 SimExit
+452 Elapsed time:    0:29:11    Wed Nov 12 11:39:12 2025
+453 User CPU time used: 1 seconds
+454 System CPU time used: 0 seconds
+455 Sim process exit

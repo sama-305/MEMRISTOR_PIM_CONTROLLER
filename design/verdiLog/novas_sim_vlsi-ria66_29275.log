@@ -1,0 +1,39 @@
+Invoking simulator...
+
+./simv -sml=verdi +UVM_VERDI_TRACE=UVM_AWARE +fsdb+gate=off -ucli2Proc -ucli
+debImport "-i" "-simflow" "-dbdir" "./simv.daidir"
+*Verdi* Loading libsscore_vcs202206.so
+
+FSDB Dumper for VCS, Release Verdi_T-2022.06-SP2, Linux x86_64/64bit, 11/22/2022
+(C) 1996 - 2022 by Synopsys, Inc.
+*Verdi* : Create FSDB file '/users/epadsh/Project/design/inter.fsdb'
+
+*Verdi* : Flush all FSDB Files at 0 ps.
+
+*Verdi* : Enable RPC Server(29309)
+
+srcTBInvokeSim
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2_Full64; Runtime version T-2022.06-SP2_Full64;  Oct 22 09:51 2025
+Verdi>fsdbDumpvars 1 "tb_TOP.DUT"  +all +trace_process;fsdbDumpflush 
+
+*Verdi* : Begin traversing the scope (tb_TOP.DUT), layer (1).
+*Verdi* : Enable +trace_process and +all dumping.
+*Verdi* : End of traversing.
+*Verdi* : Flush all FSDB Files at 0 ps.
+
+Verdi>run
+*Verdi* WARNING: Env/runtime option has specified fsdbfile name as "/users/epadsh/Project/design/inter.fsdb". Fsdbfile name in task "waves.fsdb" is ignored.
+*Verdi* : Begin traversing the scope (tb_TOP), layer (0).
+*Verdi* : End of traversing.
+instr      = 0x01206030
+SELECT     = 0000
+RESET_vec  = 011111111111
+rows[BR]   = zz (öøéê ìäéåú 2'bzz)
+rows[BR-1] = 10 (öøéê ìäéåú 2'b10)
+DONE.  ôúçé àú waves.fsdb á-Verdi:  verdi -ssf waves.fsdb &
+$finish called from file "tb_TOP.sv", line 66.
+$finish at simulation time             20035000
+Simulation complete, time is 20035000 ps.
+tb_TOP.sv, 66 :     $finish;

@@ -1,0 +1,5 @@
+verdiSetActWin -dock widgetDock_<Decl._Tree>
+debImport "/users/epadsh/Project/design/OR.sv"
+verdiSetActWin -dock widgetDock_MTB_SOURCE_TAB_1
+verdiWindowResize -win $_Verdi_1 "500" "182" "900" "700"
+debExit

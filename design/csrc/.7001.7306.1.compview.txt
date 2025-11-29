@@ -1,0 +1,8 @@
+{"vcs1":{"timestamp_begin":1760520880.375775492, "rt":0.48, "ut":0.14, "st":0.10}}
+{"vcselab":{"timestamp_begin":1760520880.896494565, "rt":0.30, "ut":0.15, "st":0.04}}
+{"link":{"timestamp_begin":1760520881.234111294, "rt":0.19, "ut":0.08, "st":0.03}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1760520879.920837273}
+{"VCS_COMP_START_TIME": 1760520880.162758056}
+{"VCS_COMP_END_TIME": 1760520881.711869798}
+{"vcs1": {"peak_mem": 386124}}
+{"stitch_vcselab": {"peak_mem": 216560}}

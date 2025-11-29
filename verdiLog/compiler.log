@@ -1,0 +1,222 @@
+*design* DebussyLib (btIdent Verdi_T-2022.06-SP2)
+Command arguments:
+    +define+verilog
+    /users/epadsh/Project/design/OR.sv
+
+
+*Error* Syntax error at N
+"/users/epadsh/Project/design/OR.sv", 3: 
+
+*Error* Deferred constant logic was not initialized.
+"/users/epadsh/Project/design/OR.sv", 10: 
+
+*Error* Syntax error at VG
+"/users/epadsh/Project/design/OR.sv", 10: 
+
+*Warning* symbol logic duplicated
+"/users/epadsh/Project/design/OR.sv", 11: 
+
+*Error* Deferred constant logic was not initialized.
+"/users/epadsh/Project/design/OR.sv", 11: 
+
+*Error* Syntax error at GND
+"/users/epadsh/Project/design/OR.sv", 11: 
+
+*Warning* symbol logic duplicated
+"/users/epadsh/Project/design/OR.sv", 12: 
+
+*Error* Deferred constant logic was not initialized.
+"/users/epadsh/Project/design/OR.sv", 12: 
+
+*Error* Syntax error at FLOAT
+"/users/epadsh/Project/design/OR.sv", 12: 
+
+*Error* Syntax error at logic
+"/users/epadsh/Project/design/OR.sv", 21: 
+
+*Error* Syntax error at ;
+"/users/epadsh/Project/design/OR.sv", 22: 
+
+*Error* Syntax error at @
+"/users/epadsh/Project/design/OR.sv", 27: 
+
+*Error* failed to find symbol 'i'
+"/users/epadsh/Project/design/OR.sv", 29: 
+
+*Error* Syntax error at ++
+"/users/epadsh/Project/design/OR.sv", 29: 
+
+*Error* Syntax error at [
+"/users/epadsh/Project/design/OR.sv", 30: 
+
+*Error* Syntax error at end
+"/users/epadsh/Project/design/OR.sv", 31: 
+
+*Error* Syntax error at <=
+"/users/epadsh/Project/design/OR.sv", 32: 
+
+*Error* Syntax error at <=
+"/users/epadsh/Project/design/OR.sv", 33: 
+
+*Error* Syntax error at <=
+"/users/epadsh/Project/design/OR.sv", 34: 
+
+*Error* Syntax error at end
+"/users/epadsh/Project/design/OR.sv", 35: 
+
+*Error* failed to find symbol 'i'
+"/users/epadsh/Project/design/OR.sv", 38: 
+
+*Error* Syntax error at ++
+"/users/epadsh/Project/design/OR.sv", 38: 
+
+*Error* Syntax error at [
+"/users/epadsh/Project/design/OR.sv", 39: 
+
+*Error* Syntax error at end
+"/users/epadsh/Project/design/OR.sv", 40: 
+
+*Error* Syntax error at <=
+"/users/epadsh/Project/design/OR.sv", 41: 
+
+*Error* Syntax error at <=
+"/users/epadsh/Project/design/OR.sv", 42: 
+
+*Error* Syntax error at end
+"/users/epadsh/Project/design/OR.sv", 43: 
+
+*Error* usage of IDENT: statement is supported only if the option '-sv' is specified
+"/users/epadsh/Project/design/OR.sv", 45: 
+
+*Error* failed to find symbol 'i'
+"/users/epadsh/Project/design/OR.sv", 46: 
+
+*Error* Syntax error at ++
+"/users/epadsh/Project/design/OR.sv", 46: 
+
+*Error* Syntax error at [
+"/users/epadsh/Project/design/OR.sv", 47: 
+
+*Error* Syntax error at end
+"/users/epadsh/Project/design/OR.sv", 48: 
+
+*Error* Syntax error at [
+"/users/epadsh/Project/design/OR.sv", 50: 
+
+*Error* Syntax error at [
+"/users/epadsh/Project/design/OR.sv", 51: 
+
+*Error* Syntax error at [
+"/users/epadsh/Project/design/OR.sv", 52: 
+
+*Error* Syntax error at <=
+"/users/epadsh/Project/design/OR.sv", 55: 
+
+*Error* Syntax error at <=
+"/users/epadsh/Project/design/OR.sv", 56: 
+
+*Error* Syntax error at end
+"/users/epadsh/Project/design/OR.sv", 57: 
+
+*Error* Syntax error at <=
+"/users/epadsh/Project/design/OR.sv", 58: 
+
+*Error* Syntax error at end
+"/users/epadsh/Project/design/OR.sv", 59: 
+
+*Error* Syntax error at end
+"/users/epadsh/Project/design/OR.sv", 60: 
+
+*Error* usage of IDENT: statement is supported only if the option '-sv' is specified
+"/users/epadsh/Project/design/OR.sv", 62: 
+
+*Error* failed to find symbol 'i'
+"/users/epadsh/Project/design/OR.sv", 63: 
+
+*Error* Syntax error at ++
+"/users/epadsh/Project/design/OR.sv", 63: 
+
+*Error* Syntax error at [
+"/users/epadsh/Project/design/OR.sv", 64: 
+
+*Error* Syntax error at end
+"/users/epadsh/Project/design/OR.sv", 65: 
+
+*Error* Syntax error at [
+"/users/epadsh/Project/design/OR.sv", 67: 
+
+*Error* Syntax error at [
+"/users/epadsh/Project/design/OR.sv", 68: 
+
+*Error* Syntax error at <=
+"/users/epadsh/Project/design/OR.sv", 72: 
+
+*Error* Syntax error at <=
+"/users/epadsh/Project/design/OR.sv", 73: 
+
+*Error* Syntax error at end
+"/users/epadsh/Project/design/OR.sv", 74: 
+
+*Error* Syntax error at <=
+"/users/epadsh/Project/design/OR.sv", 75: 
+
+*Error* Syntax error at end
+"/users/epadsh/Project/design/OR.sv", 76: 
+
+*Error* Syntax error at end
+"/users/epadsh/Project/design/OR.sv", 77: 
+
+*Error* usage of IDENT: statement is supported only if the option '-sv' is specified
+"/users/epadsh/Project/design/OR.sv", 79: 
+
+*Error* Syntax error at [
+"/users/epadsh/Project/design/OR.sv", 80: 
+
+*Error* Syntax error at [
+"/users/epadsh/Project/design/OR.sv", 81: 
+
+*Error* Syntax error at <=
+"/users/epadsh/Project/design/OR.sv", 82: 
+
+*Error* Syntax error at <=
+"/users/epadsh/Project/design/OR.sv", 83: 
+
+*Error* Syntax error at end
+"/users/epadsh/Project/design/OR.sv", 84: 
+
+*Error* Syntax error at :
+"/users/epadsh/Project/design/OR.sv", 86: 
+
+*Error* Syntax error at endcase
+"/users/epadsh/Project/design/OR.sv", 87: 
+
+*Error* Syntax error at end
+"/users/epadsh/Project/design/OR.sv", 88: 
+
+*Error* Syntax error at end
+"/users/epadsh/Project/design/OR.sv", 89: 
+Highest level modules:
+OR
+
+
+*Error* failed to find identifier N
+"/users/epadsh/Project/design/OR.sv", 15: 
+
+*Error* failed to find identifier N
+"/users/epadsh/Project/design/OR.sv", 16: 
+
+*Error* failed to find identifier reset
+"/users/epadsh/Project/design/OR.sv", 28: 
+
+*Error* failed to find identifier state
+"/users/epadsh/Project/design/OR.sv", 36: 
+
+*Error* failed to find identifier S0
+"/users/epadsh/Project/design/OR.sv", 37: 
+
+*Error* failed to find identifier N
+"/users/epadsh/Project/design/OR.sv", 54: 
+
+*Error* failed to find identifier N
+"/users/epadsh/Project/design/OR.sv", 70: 
+Total	69 error(s),   2 warning(s)

@@ -1,0 +1,12 @@
+Invoking simulator...
+Verdi>simv -sml=verdi +UVM_VERDI_TRACE=UVM_AWARE +fsdb+gate=off -ucli2Proc -ucli
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06-SP2_Full64; Runtime version T-2022.06-SP2_Full64;  Oct  4 20:01 2025
+*Verdi* Loading libsscore_vcs202206.so
+FSDB Dumper for VCS, Release Verdi_T-2022.06-SP2, Linux x86_64/64bit, 11/22/2022
+(C) 1996 - 2022 by Synopsys, Inc.
+*Verdi* FSDB WARNING: Simv_lock file is locked (/users/epadsh/Project/design/inter.fsdb.slock).
+*Verdi* ERROR: Failed to create FSDB file: '/users/epadsh/Project/design/inter.fsdb'.
+*Verdi* WARNING: fsdbDumpflush - The FSDB file has not been created.
+*Verdi* : Enable RPC Server(7263)

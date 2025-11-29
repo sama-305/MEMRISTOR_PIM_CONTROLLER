@@ -1,0 +1,24 @@
+!SESSION 2025-09-14 20:19:14.106 -----------------------------------------------
+eclipse.buildId=2022.11.0
+java.version=17.0.1
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=linux, ARCH=x86_64, WS=gtk, NL=en_US
+Command-line arguments:  -os linux -ws gtk -arch x86_64
+
+!ENTRY euclide 1 100003 2025-09-14 20:20:53.465
+!MESSAGE Installation and system info:
+Euclide plug-in version: 2022.11.0
+GTK version: 3.22.30
+GTK theme name as given by the OS: Adwaita
+
+!ENTRY euclide 1 100003 2025-09-14 20:20:54.755
+!MESSAGE Euclide is listening for incoming TCP connections on port 41485
+
+!ENTRY euclide 1 100003 2025-09-14 20:23:09.609
+!MESSAGE Successfully checked out a license for the feature 'EUCLIDE-GUI' from the license server at 27019@132.68.59.69
+
+!ENTRY euclide 1 100003 2025-09-14 20:23:09.618
+!MESSAGE Successfully checked out a license for the feature 'EUCLIDE-INTR-LINT' from the license server at 27019@132.68.59.69
+
+!ENTRY euclide 1 100003 2025-09-14 21:12:38.894
+!MESSAGE Euclide Inactive for 30 minutes, temporarily checking in license.

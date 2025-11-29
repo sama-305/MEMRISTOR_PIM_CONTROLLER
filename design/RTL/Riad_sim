@@ -1,0 +1,9 @@
+vlogan -kdb -sverilog -full64  tps65fs190rf_lvt_nt.v   
+vlogan -kdb -sverilog -full64  tps65fs190rf_lvt_nt_udp.v  
+vlogan -kdb -sverilog -full64  io_W120_3W_18V.v  
+vlogan -kdb -sverilog -full64  io_W120_3W_18V_udp.v  
+vlogan -kdb -sverilog -full64  NeuralNet_syn.v top_tb.v   
+#vlogan -kdb -sverilog -full64 +v2k NeuralNet_syn.v tps65fs190rf_lvt_nt.v tps65fs190rf_lvt_nt_udp.v top_tb.v
+vcs -kdb -debug_access+all -full64 top_tb             
+./simv -gui 
+

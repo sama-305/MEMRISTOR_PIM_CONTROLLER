@@ -1,0 +1,3 @@
+Command Line: /eda/synopsys/2022-23/RHELx86/VCS_2022.06-SP2/linux64/bin/elabcom -logdir simv.daidir/elabcomLog -simvdaidir simv.daidir -elab simv.daidir/kdb -simflow -topfile simv.daidir/.elabcomTopFile -ssv -ssy +disable_message+C00380+C00381 +disable_message+C00388+C00389
+uname(Linux vlsi-venus62 4.18.0-553.54.1.el8_10.x86_64 #1 SMP Sat May 17 16:41:33 EDT 2025 x86_64)
+au time 0.179469 0.013753 0.009085 delta 90894336 90894336 total 308031488 308031488

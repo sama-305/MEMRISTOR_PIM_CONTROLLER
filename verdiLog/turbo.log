@@ -1,0 +1,3 @@
+Command Line: /eda/synopsys/2022-23/RHELx86/VERDI_2022.06-SP2/platform/LINUXAMD64/bin/Novas /users/epadsh/Project/design/OR.sv -serverPort 43921 -euclide_ip 132.68.59.66 -euclide_port 43876 -euclide_workspace /users/epadsh/Project/WS -euclide_project_name RTL
+uname(Linux vlsi-ria66 3.10.0-1160.62.1.el7.x86_64 #1 SMP Wed Mar 23 09:04:02 UTC 2022 x86_64)
+au time 33.907456 2.564465 0.398174 delta 256679936 256679936 total 807489536 807489536

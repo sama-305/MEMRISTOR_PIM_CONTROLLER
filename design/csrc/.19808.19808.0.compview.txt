@@ -1,0 +1,5 @@
+{"comelab":{"timestamp_begin":1760980109.498990787, "rt":0.54, "ut":0.28, "st":0.15}}
+{"SNPS_VCS_INTERNAL_ROOT_START_TIME": 1760980109.308907885}
+{"VCS_COMP_START_TIME": 1760980109.308907885}
+{"VCS_COMP_END_TIME": 1760980110.069426912}
+{"VCS_USER_OPTIONS": "-kdb -debug_access+all -full64 tb_instruction_decoder"}

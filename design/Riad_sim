@@ -1,0 +1,6 @@
+//vlogan -kdb -sverilog -full64  AND.sv                                   
+vlogan -kdb -sverilog -full64  OR.sv                                   
+vlogan -kdb -sverilog -full64  tb_OR.sv                          
+vcs -kdb -debug_access+all -full64 tb_OR     
+./simv -gui 
+

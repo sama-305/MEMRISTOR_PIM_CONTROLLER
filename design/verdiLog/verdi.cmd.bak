@@ -1,0 +1,64 @@
+simSetSimulator "-vcssv" -exec "./simv" -args " " -uvmDebug on
+debImport "-i" "-simflow" "-dbdir" "./simv.daidir"
+srcTBInvokeSim
+verdiSetActWin -dock widgetDock_<Member>
+verdiSetActWin -dock widgetDock_MTB_SOURCE_TAB_1
+srcHBSelect "tb_MAX.uut" -win $_nTrace1
+srcHBSelect "tb_MAX.uut" -win $_nTrace1
+verdiSetActWin -dock widgetDock_<Inst._Tree>
+wvCreateWindow
+srcHBAddObjectToWave -clipboard
+wvDrop -win $_nWave3
+verdiSetActWin -win $_nWave3
+srcTBRunSim
+verdiDockWidgetMaximize -dock windowDock_nWave_3
+wvZoomOut -win $_nWave3
+wvZoomOut -win $_nWave3
+wvZoomOut -win $_nWave3
+wvZoomOut -win $_nWave3
+wvZoomOut -win $_nWave3
+wvZoomOut -win $_nWave3
+wvZoomOut -win $_nWave3
+wvZoomOut -win $_nWave3
+wvZoomIn -win $_nWave3
+wvSelectSignal -win $_nWave3 {( "uut" 4 )} 
+wvSetPosition -win $_nWave3 {("uut" 4)}
+wvExpandBus -win $_nWave3
+wvSetPosition -win $_nWave3 {("uut" 517)}
+wvSelectSignal -win $_nWave3 {( "uut" 484 )} 
+wvZoomOut -win $_nWave3
+wvZoomOut -win $_nWave3
+wvZoomOut -win $_nWave3
+wvSetCursor -win $_nWave3 370960.819771 -snap {("uut" 503)}
+wvSetCursor -win $_nWave3 395033.152502 -snap {("uut" 502)}
+wvSetCursor -win $_nWave3 379602.169982 -snap {("uut" 503)}
+wvSetCursor -win $_nWave3 613535.864979 -snap {("uut" 507)}
+wvSetCursor -win $_nWave3 605511.754069 -snap {("uut" 507)}
+wvSetCursor -win $_nWave3 605511.754069 -snap {("uut" 507)}
+wvSetCursor -win $_nWave3 608597.950573 -snap {("uut" 493)}
+wvScrollDown -win $_nWave3 1
+wvScrollDown -win $_nWave3 1
+wvScrollUp -win $_nWave3 1
+wvScrollUp -win $_nWave3 1
+wvScrollUp -win $_nWave3 1
+wvZoomOut -win $_nWave3
+wvZoomIn -win $_nWave3
+wvZoomIn -win $_nWave3
+wvZoomOut -win $_nWave3
+wvSelectSignal -win $_nWave3 {( "uut" 473 )} 
+wvScrollDown -win $_nWave3 0
+wvSelectSignal -win $_nWave3 {( "uut" 471 )} 
+wvScrollDown -win $_nWave3 0
+wvScrollDown -win $_nWave3 5
+wvScrollDown -win $_nWave3 1
+wvScrollDown -win $_nWave3 1
+wvScrollDown -win $_nWave3 1
+wvScrollDown -win $_nWave3 1
+wvScrollDown -win $_nWave3 1
+wvScrollDown -win $_nWave3 1
+wvScrollDown -win $_nWave3 1
+wvScrollDown -win $_nWave3 0
+wvScrollUp -win $_nWave3 1
+wvScrollUp -win $_nWave3 1
+wvScrollDown -win $_nWave3 1
+debExit

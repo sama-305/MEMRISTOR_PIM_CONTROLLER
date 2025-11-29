@@ -1,0 +1,12 @@
+
+VLOGAN	= vlogan
+VLOGAN_OPT	= -kdb -sverilog -full64 -full64
+
+all :		_VCSgd_bN3Gee_1.db \
+
+
+
+_VCSgd_bN3Gee_1.db :	tb_TOP.sv 
+		${VLOGAN}  ${VLOGAN_OPT} tb_TOP.sv
+
+

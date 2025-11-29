@@ -1,0 +1,17 @@
+AND.sv
+FULLADDER.sv
+FULLSUBTRACTOR.sv
+MAX.sv
+MIN.sv
+MUX.sv
+MUX12.sv
+NAND.sv
+NOR.sv
+NOT.sv
+OR.sv
+TOP.sv
+XNOR.sv
+XOR.sv
+instruction_decoder.sv
+row_decoder.sv
+tb_TOP.sv

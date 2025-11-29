@@ -1,0 +1,10 @@
+Invoking simulator...
+Verdi>simv -sml=verdi +fsdb+gate=off -ucli2Proc -ucli
+srcShowFile -file /users/epadsh/Project/design/RTL/OR.sv -scope OR -line 3
+srcShowFile -file /users/epadsh/Project/design/RTL/OR.sv -scope OR -line 3
+srcShowFile -file /users/epadsh/Project/design/RTL/OR.sv -scope OR -line 3
+srcHBSelect "OR.NOR_GATE" -win $_nTrace1
+srcHBSelect "OR.NOR_GATE" -win $_nTrace1
+srcHBSelect "OR.NOR_GATE" -win $_nTrace1
+srcShowFile -file /users/epadsh/Project/design/OR.sv -scope OR -line 1
+debExit

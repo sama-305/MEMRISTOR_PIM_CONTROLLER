@@ -1,0 +1,8 @@
+vlogan -kdb -sverilog -full64  tps65fs190rf_lvt_nt.v   
+vlogan -kdb -sverilog -full64  tps65fs190rf_lvt_nt_udp.v  
+vlogan -kdb -sverilog -full64  io_W120_3W_18V.v  
+vlogan -kdb -sverilog -full64  io_W120_3W_18V_udp.v  
+vlogan -kdb -sverilog -full64  top.v top_tb.v   
+vcs -kdb -debug_access+all -full64 top_tb             
+./simv -gui 
+

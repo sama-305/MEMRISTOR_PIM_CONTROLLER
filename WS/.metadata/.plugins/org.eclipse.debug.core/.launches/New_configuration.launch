@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<launchConfiguration type="veride.launch_configurations.simulatorBuildLaunchConfigurationType">
+    <booleanAttribute key="veride.launch_configurations.simulatorBuildLaunchConfigurationTypeTab.simulatorBuildBashShellTypeAttribute" value="false"/>
+    <stringAttribute key="veride.launch_configurations.simulatorBuildLaunchConfigurationTypeTab.simulatorBuildCommandCheckedStatesAttribute" value=""/>
+    <listAttribute key="veride.launch_configurations.simulatorBuildLaunchConfigurationTypeTab.simulatorBuildCommandRunDirsAttribute"/>
+    <listAttribute key="veride.launch_configurations.simulatorBuildLaunchConfigurationTypeTab.simulatorBuildCommandsAttribute"/>
+    <booleanAttribute key="veride.launch_configurations.simulatorBuildLaunchConfigurationTypeTab.simulatorBuildCommandsInSameProcessEnabledAttribute" value="false"/>
+    <booleanAttribute key="veride.launch_configurations.simulatorBuildLaunchConfigurationTypeTab.simulatorBuildCshShellTypeAttribute" value="false"/>
+    <stringAttribute key="veride.launch_configurations.simulatorBuildLaunchConfigurationTypeTab.simulatorBuildDefaultWorkingDirectoryAttribute" value="/users/epadsh/Project"/>
+    <booleanAttribute key="veride.launch_configurations.simulatorBuildLaunchConfigurationTypeTab.simulatorBuildUseDefaultWorkingDirectoryAttribute" value="false"/>
+</launchConfiguration>
